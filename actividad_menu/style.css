@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.navbar{
+    /*estilos de tamaño*/
+    width: 100%;
+    height: 100px;
+    /*estilos de posicionamiento */
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    /*estilos de color*/
+    background-color: black;
+    color: white;
+    gap: 430px;
+}
+
+.navbar_logo{
+    flex-direction: row;
+    display: flex;
+    color:oklch(69.6% 0.17 162.48);
+    gap: 50px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}   
+
+.navbar_logo-imagen{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+.navbar_opciones{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar_login_a{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+.navbar_login_a-imagen{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
